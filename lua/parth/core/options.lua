@@ -2,7 +2,6 @@ local opts = {
   shiftwidth = 2,
   tabstop = 2,
   expandtab = true,
-  wrap = false,
   termguicolors = true,
   number = true,
   relativenumber = true,
@@ -18,6 +17,10 @@ local opts = {
   updatetime = 250,
   pumheight = 10,
   mousemoveevent = true,
+  wrap = true,
+  linebreak = true,
+  breakindent = true,
+  textwidth = 0,
 }
 
 -- Set options from table

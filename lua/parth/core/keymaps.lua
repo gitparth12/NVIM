@@ -59,6 +59,10 @@ map("n", "<leader>bn", "<cmd>bn<CR>", { desc = "Go to next buffer" })
 map("n", "<leader>bp", "<cmd>bp<CR>", { desc = "Go to previous buffer" })
 map("n", "<leader>bx", "<cmd>bd<CR>", { desc = "Delete current buffer" })
 
+-- Move by visual line unless count is given
+map("n", "j", "v:count ? 'j' : 'gj'", { expr = true })
+map("n", "k", "v:count ? 'k' : 'gk'", { expr = true })
+
 -- remove C-j and C-k remaps
 -- map("n", "<C-J>", "")
 -- map("n", "<C-K>", "")

@@ -1,7 +1,11 @@
 local M = {}
 
-M.map = function(mode, lhs, rhs, desc)
-  vim.keymap.set(mode, lhs, rhs, { silent = true })
+M.map = function(mode, lhs, rhs, opts)
+  if type(opts) == "string" then
+    opts = { desc = opts }
+  end
+  opts = vim.tbl_extend("force", { silent = true }, opts or {})
+  vim.keymap.set(mode, lhs, rhs, opts)
 end
 
 M.lsp_map = function(lhs, rhs, bufnr, desc)
